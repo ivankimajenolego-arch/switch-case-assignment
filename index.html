@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text"placeholder="select a stock: shoes, shirt, short"Id="txt_stock">
+    <button onclick="identify()">GO</button>
+    <h2 id="text"></h2>
+    <h2 id="1"></h2>
+    <h2 id="2"></h2>
+    <h2 id="3"></h2>
+
+    <script>
+     function identify(){
+     let stock = document.getElementById("txt_stock").value;
+
+     switch(stock){
+        case "shoes":
+            document.getElementById("1").innerText = "nike";
+            document.getElementById("2").innerText = "adidas";
+            document.getElementById("3").innerText = "fuma";
+            break;
+
+        case "shirt":
+            document.getElementById("1").innerText = "ilo city";
+            document.getElementById("2").innerText = "bny";
+            document.getElementById("3").innerText = "penshoppe";
+            break;
+
+        case "short":
+            document.getElementById("1").innerText = "urban";
+            document.getElementById("2").innerText = "fubo";
+            document.getElementById("3").innerText = "trunks";
+            break;
+        
+            }
+        }
+    </script>
+    
+</body>
+</html>
